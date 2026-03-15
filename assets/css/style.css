@@ -1,0 +1,139 @@
+:root {
+  /* Couleurs extraites de colors.png */
+  --ivory-mist: #FFF8F0;
+  --ocean-breeze: #9DD9D2;
+  --golden-nectar: #F4D06F;
+  --sunset-ember: #FF8811;
+
+  /* Couleurs de fond sombres pour correspondre au design de base */
+  --bg-dark: #121212;
+  --bg-cards: #1E1E1E;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--ivory-mist);
+  font-family: Arial, sans-serif;
+}
+.text-muted {
+    --bs-text-opacity: 1;
+    color: var(--golden-nectar) !important;
+}
+
+/* Typographie simple */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+}
+
+section {
+  padding: 80px 0;
+}
+
+section h2 {
+  color: var(--golden-nectar);
+  margin-bottom: 40px;
+  border-bottom: 3px solid var(--sunset-ember);
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--bg-cards) !important;
+  border-bottom: 2px solid #333;
+}
+
+.navbar-brand {
+  color: var(--sunset-ember) !important;
+}
+
+.nav-link {
+  color: var(--ivory-mist) !important;
+}
+
+.nav-link:hover {
+  color: var(--golden-nectar) !important;
+}
+
+/* Utils */
+.text-accent {
+  color: var(--sunset-ember);
+}
+
+.bg-darker {
+  background-color: #0c0c0c;
+}
+
+/* Boutons */
+.btn-primary {
+  background-color: var(--sunset-ember);
+  border-color: var(--sunset-ember);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #e67a0f;
+  border-color: #e67a0f;
+  color: #fff;
+}
+
+.btn-outline-primary {
+  color: var(--sunset-ember);
+  border-color: var(--sunset-ember);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--sunset-ember);
+  color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+  padding-top: 150px;
+  padding-bottom: 100px;
+}
+
+.hero-img-container {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;
+  border: 5px solid var(--ocean-breeze);
+}
+
+.hero-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Badges Compétences */
+.badge-skill {
+  background-color: var(--ocean-breeze);
+  color: #000;
+  font-size: 1rem;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+/* Cards */
+.card {
+  background-color: var(--bg-cards);
+  border: 1px solid #333;
+  color: var(--ivory-mist);
+}
+
+.card-title {
+  color: var(--ivory-mist);
+}
+
+.card-subtitle {
+  color: var(--ocean-breeze) !important;
+}
+
+/* Footer */
+footer {
+  background-color: var(--bg-cards);
+}
